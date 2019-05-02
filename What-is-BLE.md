@@ -1,0 +1,1 @@
+BLE is short for Bluetooth Low Energy
