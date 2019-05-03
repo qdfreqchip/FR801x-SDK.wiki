@@ -11,9 +11,9 @@ The physical layer (PHY) is a 1-Mbps adaptive frequency-hopping GFSK (Gaussian f
 
 The Generic Access Profile (GAP) controls the RF state of the device, with the device in one of five states:
 
-Standby
-Advertising
-Scanning
-Initiating
-Connected
+* Standby
+* Advertising
+* Scanning
+* Initiating
+* Connected
 Advertisers transmit data without connecting, while scanners scan for advertisers. An initiator is a device that responds to an advertiser with a request to connect. If the advertiser accepts the connection request, both the advertiser and initiator enter a connected state. When a device is connected, it connects as either master or slave. The device initiating the connection becomes the master and the device accepting the request becomes the slave.
