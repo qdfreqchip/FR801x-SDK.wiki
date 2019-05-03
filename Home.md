@@ -6,3 +6,5 @@ Welcome to the Freqchip BLE wiki!
 * BLE Scanning and Advertising
 * BLE Connections
 * BLE Custom Profile
+* BLE Over The Air update (OTA) on FR801X
+* BLE Security Fundamentals
