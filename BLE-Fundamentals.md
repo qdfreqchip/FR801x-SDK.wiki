@@ -15,5 +15,6 @@ The Generic Access Profile (GAP) controls the RF state of the device, with the d
 * Advertising
 * Scanning
 * Initiating
-* Connected
+* Connected  
+
 Advertisers transmit data without connecting, while scanners scan for advertisers. An initiator is a device that responds to an advertiser with a request to connect. If the advertiser accepts the connection request, both the advertiser and initiator enter a connected state. When a device is connected, it connects as either master or slave. The device initiating the connection becomes the master and the device accepting the request becomes the slave.
