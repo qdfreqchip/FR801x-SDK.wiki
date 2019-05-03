@@ -6,4 +6,15 @@ Bluetooth devices send advertising packets (PDUs) to broadcast data, and to allo
 | ADV_IND         | Used to send connectable undirected advertisement     | 31 bytes | 31 bytes | Yes |
 | ADV_DIRECT_IND  | Used to send connectable directed advertisement       | N/A      | N/A      | Yes |
 | ADV_SCAN_IND    | Used to send scannable undirected advertisement       | 31 bytes | 31 bytes | No  |
-| ADV_NONCONN_IND | Used to send non-connectable undirected advertisement | 31 bytes | N/A      | No  |
+| ADV_NONCONN_IND | Used to send non-connectable undirected advertisement | 31 bytes | N/A      | No  |  
+
+The above table shows that all the advertising modes use the 31 payload bytes for advertisement data except directed advertising, which uses the 6-byte device address of the initiating device. Directed advertisements have an intended receiving device (scanner), while undirected advertisements do not have a specific intended receiver. In addition, all the advertising types enable sending a scan response, except for the directed and non-connectable advertising. See BT Core Spec V4.2 Vol. 6, Part B, Section 4.4 for more information.
+
+The following table summarizes the parameters that can be configured for advertising.
+
+
+| Advertising Parameter | Description | Range   |
+| :------               | :------     | :------ |
+| Advertising Interval  | Time between the start of two consecutive advertising events | 20ms to 10.24s |
+| Advertising Types | Different PDUs are sent for different types of advertising | Connectable undirected, connectable directed, scannable undirected, non-connectable |
+| Advertising Channels | Advertising packets are sent on three channels	Different combinations of channels | 37, 38, 39 |
