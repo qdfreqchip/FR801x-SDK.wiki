@@ -1,1 +1,2 @@
-BLE is short for Bluetooth Low Energy
+# Introduction  
+Bluetooth Core Specification Version 4.2 allows for two systems of wireless technology: Basic Rate (BR: BR/EDR for Basic Rate/Enhanced Data Rate) and Bluetooth Low Energy. The Bluetooth Low Energy system was created to transmit small packets of data, while consuming significantly less power than BR/EDR devices.
