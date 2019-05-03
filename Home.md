@@ -5,3 +5,4 @@ Welcome to the Freqchip BLE wiki!
 * BLE Fundamentals  
 * BLE Scanning and Advertising
 * BLE Connections
+* BLE Custom Profile
