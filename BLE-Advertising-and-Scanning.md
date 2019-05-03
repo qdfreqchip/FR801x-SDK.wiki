@@ -19,4 +19,4 @@ The following table summarizes the parameters that can be configured for adverti
 | Advertising Types | Different PDUs are sent for different types of advertising | Connectable undirected, connectable directed, scannable undirected, non-connectable |
 | Advertising Channels | Advertising packets are sent on three channels	Different combinations of channels | 37, 38, 39 |  
 
-The device advertises on three channels. The advertising channels are channel 37 (2402 MHz), channel 38 (2426 MHz), and channel 39 (2480 MHz). These channels are selected to minimize interference from Wi-Fi channels. The following diagram shows an advertising event when advertising on all three channels.
+The device advertises on three channels. The advertising channels are channel 37 (2402 MHz), channel 38 (2426 MHz), and channel 39 (2480 MHz). These channels are selected to minimize interference from Wi-Fi channels. The following diagram shows an advertising event when advertising on all three channels. 
