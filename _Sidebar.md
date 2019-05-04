@@ -1,6 +1,6 @@
 * What is FR801X
-* BLE Fundamentals
-* BLE Advertising and Scanning
+* [BLE Fundamentals](https://github.com/qdfreqchip/FR801x-SDK/wiki/BLE-Fundamentals)
+* [BLE Advertising and Scanning](https://github.com/qdfreqchip/FR801x-SDK/wiki/BLE-Advertising-and-Scanning)
 * BLE Connections
 * BLE Custom Profile
 * BLE Over The Air update (OTA) on FR801X
@@ -8,8 +8,8 @@
 
 -----------------------------------------------
 * FR801X 介绍
-* BLE 基本介绍
-* BLE 广播和扫描
+* [BLE 基本介绍](https://github.com/qdfreqchip/FR801x-SDK/wiki/BLE-%E5%9F%BA%E6%9C%AC%E4%BB%8B%E7%BB%8D)  
+* [BLE 广播和扫描](https://github.com/qdfreqchip/FR801x-SDK/wiki/BLE-%E5%B9%BF%E6%92%AD%E5%92%8C%E6%89%AB%E6%8F%8F)
 * BLE 连接
 * BLE 自定义 Profile
 * BLE 在FR801X 上进行空中固件升级 (OTA)
