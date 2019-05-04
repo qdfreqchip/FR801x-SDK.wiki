@@ -3,9 +3,10 @@
 
 # BLE协议栈基础知识
 
-<div align=center><img src="https://github.com/FreqBLE/Images/blob/master/SDK/BLE%20Fundamentals/ble%20protocol%20basic.jpeg?raw=true" width = 60% height = 60%>  
-<div align=center>图1. BLE协议栈。  
-<div align=left>图1显示了BLE协议栈架构。
+<div align=center><img src="https://github.com/FreqBLE/Images/blob/master/SDK/BLE%20Fundamentals/ble%20protocol%20basic.jpeg?raw=true" width = 60% height = 60%>
+  
+图1. BLE协议栈。</div>  
+图1.显示了BLE协议栈架构。
 蓝牙低功耗协议栈（或协议栈）由控制器和主机组成。
 控制器和主机的这种分离源于经典蓝牙BR / EDR设备的实现，其中两个部分是分开实现的。任何配置文件和应用程序都位于协议堆栈的GAP和GATT层之上。
 
