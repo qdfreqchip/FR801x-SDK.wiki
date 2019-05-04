@@ -1,5 +1,5 @@
 # Setting up Building Environment  
-* [Download Keil v5.22 plus from](https://www.keil.com) and install it.
+* Download [Keil](https://www.keil.com/) v5.22 or plus and install it.
 * Open exmaple code in the folder examples. For instance, examples\ble_peripheral\ble_simple_peripheral\proj\ble_simple_peripheral.uvprojx is the sample project for simple BLE Peripheral.
 * Click Project->Build Target to build the project. If you want to rebuild the whole project, please click Project->Rebuild all target files.
 * Binary image ble_simple_peripheral.bin is generaged in the folder examples\ble_peripheral\ble_simple_peripheral\proj\Output

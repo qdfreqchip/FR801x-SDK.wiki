@@ -1,5 +1,5 @@
 # 编译环境搭建  
-* [从Keil的网站下载并安装Keil v5.22或以上的版本](https://www.keil.com).
+* 从[Keil](https://www.keil.com/)的网站下载并安装Keil v5.22或以上的版本
 * 从目录examples里面打开需要的例程. 例如, examples\ble_peripheral\ble_simple_peripheral\proj\ble_simple_peripheral.uvprojx是simple BLE Peripheral的例程.
 * 点击Project->Build Target来编译这个工程. 如果你想重新编译整个工程, 请点击Project->Rebuild all target files.
 * 固件ble_simple_peripheral.bin会在目录examples\ble_peripheral\ble_simple_peripheral\proj\Output里面生成
