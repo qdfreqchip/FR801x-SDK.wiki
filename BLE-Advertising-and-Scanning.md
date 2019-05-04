@@ -28,9 +28,9 @@ The device advertises on three channels. The advertising channels are channel **
 
 When not connected, Bluetooth devices can either advertise their presence by transmitting advertisement packets or scan for nearby devices that are advertising. This process of scanning for devices is called device discovery. There are two types of scanning; active and passive. The difference is that an active scanner can send a scan request to request additional information from the advertiser, while a passive scanner can only receive data from advertising device. Note that the terms "discovery" and "scanning" may be used interchangeably. The figure below shows the sequence where the scanner sends a scan request to an advertiser during an advertising event.
 
-<div align=center><img src="https://github.com/FreqBLE/Images/blob/master/SDK/BLE%20Advertising%20and%20Scanning/scanning_flowchart.png?raw=true" width = 50% height = 50%> 
+<div align=center><img src="https://github.com/FreqBLE/Images/blob/master/SDK/BLE%20Advertising%20and%20Scanning/scanning_flowchart.png?raw=true" width = 50% height = 50%></div>
 
-<div align=left>When it comes to the timing of a scan, there are a few parameters you need to get familiar with. Each of these parameters has a range dictated by the Bluetooth Core Spec. The Time Inter Frame Space(T_IFS) is the time interval between two consecutive packets on the same channel index and is set to 150us by the BLE specification.
+When it comes to the timing of a scan, there are a few parameters you need to get familiar with. Each of these parameters has a range dictated by the Bluetooth Core Spec. The Time Inter Frame Space(T_IFS) is the time interval between two consecutive packets on the same channel index and is set to 150us by the BLE specification.
 
 | Scan Parameter | Description | Range |
 | :------        | :------     | :---- |
@@ -40,4 +40,4 @@ When not connected, Bluetooth devices can either advertise their presence by tra
 
 Note that the order of the scanning channels are not configurable, the device will scan on channel **37 (2402 MHz)**, channel **38 (2426 MHz)**, and channel **39 (2480 MHz)** respectively and in that order on every scanning interval for the length of time defined by the scanning window. The following diagram visually shows the scanning parameters:
 
-<div align=center><img src="https://github.com/FreqBLE/Images/blob/master/SDK/BLE%20Advertising%20and%20Scanning/scanning_diagram.png?raw=true" width = 60% height = 60%> 
+<div align=center><img src="https://github.com/FreqBLE/Images/blob/master/SDK/BLE%20Advertising%20and%20Scanning/scanning_diagram.png?raw=true" width = 60% height = 60%></div> 
