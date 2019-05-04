@@ -1,4 +1,4 @@
-Welcome to the Freqchip BLE wiki!
+Welcome to the Freqchip BLE wiki! **中文**
 
 # Freqchip BLE solution
 * What is FR801X  
