@@ -1,4 +1,4 @@
-Welcome to the Freqchip BLE wiki! **中文**
+Welcome to the Freqchip BLE wiki! [**中文**](https://github.com/qdfreqchip/FR801x-SDK/wiki/%E4%B8%AD%E6%96%87%E9%A6%96%E9%A1%B5)
 
 # Freqchip BLE solution
 * What is FR801X  
