@@ -19,7 +19,7 @@ The following table summarizes the parameters that can be configured for adverti
 | Advertising Types | Different PDUs are sent for different types of advertising | Connectable undirected, <br>Connectable directed, <br>Scannable undirected, <br>Non-connectable |
 | Advertising Channels | Advertising packets are sent on 3 channels. <br>The 3 channels can be used as any different combinations | 37, 38, 39 |  
 
-The device advertises on three channels. The advertising channels are channel 37 (2402 MHz), channel 38 (2426 MHz), and channel 39 (2480 MHz). These channels are selected to minimize interference from Wi-Fi channels. The following diagram shows an advertising event when advertising on all three channels. 
+The device advertises on three channels. The advertising channels are channel **37 (2402 MHz)**, channel **38 (2426 MHz)**, and channel **39 (2480 MHz)**. These channels are selected to minimize interference from Wi-Fi channels. The following diagram shows an advertising event when advertising on all three channels. 
 <div align=center><img src="https://github.com/FreqBLE/Images/blob/master/SDK/BLE%20Advertising%20and%20Scanning/adv_channels_diag.png?raw=true" width = 60% height = 60%>  
 
 <div align=left>Note that the same data (ADV_IND) is sent on all three channels. The device can be modified to advertise only on selected channels. Advertising on fewer channels will save power, however using more channels will increase the likelihood of a peer device receiving the packet.
@@ -37,3 +37,7 @@ When not connected, Bluetooth devices can either advertise their presence by tra
 | Scan Interval | Interval between the start of two consecutive scan windows | 10ms to 10.24s |
 | Scan Window | The duration in which the Link Layer scans on one channel | 10ms to 10.24s |
 | Scan Duration | The duration in which the device stays in the scanning state |10ms to infinity |
+
+Note that the order of the scanning channels are not configurable, the device will scan on channel **37 (2402 MHz)**, channel **38 (2426 MHz)**, and channel **39 (2480 MHz)** respectively and in that order on every scanning interval for the length of time defined by the scanning window. The following diagram visually shows the scanning parameters:
+
+<div align=center><img src="https://github.com/FreqBLE/Images/blob/master/SDK/BLE%20Advertising%20and%20Scanning/scanning_diagram.png?raw=true" width = 60% height = 60%> 
