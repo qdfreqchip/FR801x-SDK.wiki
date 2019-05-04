@@ -7,3 +7,4 @@ A BLE connection always consists of two devices. The device that initiates the c
 ## Link Layer
 
 Link Layer is a part of a Bluetooth Low Energy application that keeps track of whether the device is in a connected state (link) or not. As described in [BLE Advertising and Scanning](https://github.com/qdfreqchip/FR801x-SDK/wiki/BLE-Advertising-and-Scanning), in order for BLE devices to find each other, they must either scan or advertise. A scanning device that has found a connectable advertiser can initiate a connection. The Link Layer states are summed up in the following figure.
+<div align=center><img src="https://github.com/FreqBLE/Images/blob/master/SDK/BLE%20Connections/gap_state_diagram.png?raw=true" width = 50% height = 50%> 
