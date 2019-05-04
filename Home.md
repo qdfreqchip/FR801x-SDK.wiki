@@ -2,7 +2,7 @@ Welcome to the Freqchip BLE wiki! [**中文**](https://github.com/qdfreqchip/FR8
 
 # Freqchip BLE solution
 * What is FR801x  
-* [FR801x SDK User Guide] (https://github.com/qdfreqchip/FR801x-SDK/wiki/fr801x_sdk_user_guide) 
+* [FR801x SDK User Guide](https://github.com/qdfreqchip/FR801x-SDK/wiki/fr801x_sdk_user_guide) 
 * [BLE Fundamentals](https://github.com/qdfreqchip/FR801x-SDK/wiki/BLE-Fundamentals)  
 * [BLE Advertising and Scanning](https://github.com/qdfreqchip/FR801x-SDK/wiki/BLE-Advertising-and-Scanning)
 * [BLE Connections](https://github.com/qdfreqchip/FR801x-SDK/wiki/BLE-Connections)
