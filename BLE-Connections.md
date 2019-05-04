@@ -15,4 +15,4 @@ As explained in [BLE Advertising and Scanning](https://github.com/qdfreqchip/FR8
 The connection must be initiated by the central and then accepted by the peripheral device. The connection can be terminated from either the master or the slave.
 
 The two BLE devices are connected as long as they periodically exchange data. This exchange is called a _connection event_ and consists of both devices transmitting and receiving info consecutively. Each connection event starts with the master transmitting and the slave receiving. Then the slave transmits and the master receives. 
-<div align=center><img src="https://github.com/FreqBLE/Images/blob/master/SDK/BLE%20Connections/connection_event.png?raw=true" width = 100% height = 100%> 
+<div align=center><img src="https://github.com/FreqBLE/Images/blob/master/SDK/BLE%20Connections/connection_event.png?raw=true" width = 100% height = 100%></div> 
