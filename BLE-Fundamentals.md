@@ -3,8 +3,9 @@
 
 # BLE Protocol Stack Basics  
 <div align=center><img src="https://github.com/FreqBLE/Images/blob/master/SDK/BLE%20Fundamentals/ble%20protocol%20basic.jpeg?raw=true" width = 60% height = 60%>  
-<div align=center>Figure 1. BLE Protocol Stack.  
-<div align=left>Figure 1. shows the BLE protocol stack architecture.  
+
+Figure 1. BLE Protocol Stack.</div>  
+Figure 1. shows the BLE protocol stack architecture.  
 
 The Bluetooth Low Energy protocol stack (or protocol stack) consists of the controller and the host.  
 This separation of controller and host derives from the implementation of classic Bluetooth BR/EDR devices, where the two sections are implemented separately. Any profiles and applications sit on top of the GAP and GATT layers of the protocol stack.  
