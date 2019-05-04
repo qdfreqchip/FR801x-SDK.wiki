@@ -16,10 +16,24 @@ The following table summarizes the parameters that can be configured for adverti
 | Advertising Parameter | Description | Range   |
 | :------               | :------     | :------ |
 | Advertising Interval  | Time between the start of two consecutive advertising events | 20ms to 10.24s |
-| Advertising Types | Different PDUs are sent for different types of advertising | Connectable undirected, connectable directed, scannable undirected, non-connectable |
-| Advertising Channels | Advertising packets are sent on three channels	Different combinations of channels | 37, 38, 39 |  
+| Advertising Types | Different PDUs are sent for different types of advertising | Connectable undirected, <br>Connectable directed, <br>Scannable undirected, <br>Non-connectable |
+| Advertising Channels | Advertising packets are sent on 3 channels. <br>The 3 channels can be used as any different combinations | 37, 38, 39 |  
 
 The device advertises on three channels. The advertising channels are channel 37 (2402 MHz), channel 38 (2426 MHz), and channel 39 (2480 MHz). These channels are selected to minimize interference from Wi-Fi channels. The following diagram shows an advertising event when advertising on all three channels. 
-<div align=center><img src="https://github.com/FreqBLE/Images/blob/master/SDK/BLE%20Advertising%20and%20Scanning/adv_channels_diag.png?raw=true" width = 80% height = 80%>  
+<div align=center><img src="https://github.com/FreqBLE/Images/blob/master/SDK/BLE%20Advertising%20and%20Scanning/adv_channels_diag.png?raw=true" width = 60% height = 60%>  
 
 <div align=left>Note that the same data (ADV_IND) is sent on all three channels. The device can be modified to advertise only on selected channels. Advertising on fewer channels will save power, however using more channels will increase the likelihood of a peer device receiving the packet.
+
+# Scanning
+
+When not connected, Bluetooth devices can either advertise their presence by transmitting advertisement packets or scan for nearby devices that are advertising. This process of scanning for devices is called device discovery. There are two types of scanning; active and passive. The difference is that an active scanner can send a scan request to request additional information from the advertiser, while a passive scanner can only receive data from advertising device. Note that the terms "discovery" and "scanning" may be used interchangeably. The figure below shows the sequence where the scanner sends a scan request to an advertiser during an advertising event.
+
+<div align=center><img src="https://github.com/FreqBLE/Images/blob/master/SDK/BLE%20Advertising%20and%20Scanning/scanning_flowchart.png?raw=true" width = 30% height = 30%> 
+
+<div align=left>When it comes to the timing of a scan, there are a few parameters you need to get familiar with. Each of these parameters has a range dictated by the Bluetooth Core Spec. The Time Inter Frame Space(T_IFS) is the time interval between two consecutive packets on the same channel index and is set to 150us by the BLE specification.
+
+| Scan Parameter | Description | Range |
+| :------        | :------     | :---- |
+| Scan Interval | Interval between the start of two consecutive scan windows | 10ms to 10.24s |
+| Scan Window | The duration in which the Link Layer scans on one channel | 10ms to 10.24s |
+| Scan Duration | The duration in which the device stays in the scanning state |10ms to infinity |
