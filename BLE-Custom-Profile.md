@@ -38,3 +38,20 @@ Encryption, Authentication, and Authorization.
 ### Defining Descriptors
 Depending on the characteristics, you may add descriptors. These descriptors provide information to the user about
 characteristics. They can also be used by the GATT client device to enable or disable notifications and indications.
+
+## Example in SDK
+
+Let's take ble_simple_peripheral project as example. This project contains 1 profile, the profile has 1 service, which has 5 characteristics.
+
+Note that when use smart phone apps like BLE Scanner to browse the service, it may report 128 bit UUIDs, but the project is generating 16 bit UUIDs.
+
+| Characteristic | UUID | Format | Properties | Profile Source |
+| :------         | :--- | :----  | :------    | :------        |
+| 1 | 0xFFF1 | 100 Byte | Read/Write | simple_gatt_profile.c |
+| 2 | 0xFFF2 | 100 Byte	| Read       | simple_gatt_profile.c |
+| 3 | 0xFFF3 | 100 Byte | Write	     | simple_gatt_profile.c |
+| 4 | 0xFFF4 | 100 Byte | Notify     | simple_gatt_profile.c |
+| 5 | 0xFFF5 | 100 Byte | Authenticated Read/Write | simple_gatt_profile.c |
+
+Below diagram shows the profile in GATT database structure:
+<div align=center><img src="https://raw.githubusercontent.com/wiki/qdfreqchip/FR801x-SDK/Images/BLE%20Custom%20Profile/example gatt database structure.png?raw=true" width = 80% height = 80%></div>
