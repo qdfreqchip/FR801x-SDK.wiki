@@ -4,7 +4,7 @@
 * [BLE Fundamentals](https://github.com/qdfreqchip/FR801x-SDK/wiki/BLE-Fundamentals)
 * [BLE Advertising and Scanning](https://github.com/qdfreqchip/FR801x-SDK/wiki/BLE-Advertising-and-Scanning)
 * [BLE Connections](https://github.com/qdfreqchip/FR801x-SDK/wiki/BLE-Connections)
-* BLE Custom Profile
+* [BLE Custom Profile](https://github.com/qdfreqchip/FR801x-SDK/wiki/BLE-Custom-Profile)
 * BLE Over The Air update (OTA) on FR801X
 * BLE Security Fundamentals
 
