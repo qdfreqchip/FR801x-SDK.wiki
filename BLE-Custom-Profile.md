@@ -11,7 +11,7 @@ GATT data is exposed using attributes that are organized to describe the informa
    
 * **Profiles** are high level definitions that determine the behavior of the application as a whole (i.e. Heart Rate Monitor, or Temperature Sensor). Profiles are integrated by one or more Services that define individual functionalities (i.e. a Heart Rate Monitor requires a Heart Rate Sensor and a Battery Measurement Unit).   
 
-* **Services** are integrated by one or more **Characteristics** for a service (i.e. Heart Rate Sensor might have a characteristic for Heart Rate and other for Sensor Location).  
+* **Services** are integrated by one or more **Characteristics** (i.e. Heart Rate Sensor might have a characteristic for Heart Rate and other for Sensor Location).  
 
 * **Characteristics** hold individual measurements, control points or other data, they are the main elements in GATT database to handle data. 
 
