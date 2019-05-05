@@ -20,7 +20,7 @@
 
 该设备在三个频道上进行广播宣传。 广播信道是**信道37（2402MHz）**，**信道38（2426MHz）**和**信道39（2480MHz）**。 选择这些信道以最小化来自Wi-Fi信道的干扰。 下图显示了在所有三个频道上投放广播时的广播事件。
 
-<div align=center><img src="https://github.com/FreqBLE/Images/blob/master/SDK/BLE%20Advertising%20and%20Scanning/adv_channels_diag.png?raw=true" width = 60% height = 60%></div>
+<div align=center><img src="https://raw.githubusercontent.com/wiki/qdfreqchip/FR801x-SDK/Images/BLE%20Advertising%20and%20Scanning/adv_channels_diag.png?raw=true" width = 60% height = 60%></div>
 
 请注意，在所有三个通道上发送相同的数据（ADV_IND）。 可以修改设备以仅在所选通道上进行通告。 在较少频道上进行广播将节省功耗，但是使用更多频道将增加对等设备接收分组的可能性。
 
@@ -28,7 +28,7 @@
 
 当未连接时，蓝牙设备可以通过发送广播包来广播其存在，或者扫描附近的广播设备。 扫描设备的过程称为设备发现。 有两种类型的扫描; 主动和被动。 不同之处在于，主动扫描器可以发送扫描请求以请求来自广播设备的附加信息，而被动扫描器只能从广播设备接收数据。 注意，术语“发现”和“扫描”可以互换使用。 下图显示了扫描程序在广播事件期间向广播设备发送扫描请求的顺序。
 
-<div align=center><img src="https://github.com/FreqBLE/Images/blob/master/SDK/BLE%20Advertising%20and%20Scanning/scanning_flowchart.png?raw=true" width = 50% height = 50%></div> 
+<div align=center><img src="https://raw.githubusercontent.com/wiki/qdfreqchip/FR801x-SDK/Images/BLE%20Advertising%20and%20Scanning/scanning_flowchart.png?raw=true" width = 50% height = 50%></div> 
 
 在扫描时间方面，您需要熟悉一些参数。 这些参数中的每一个都具有由蓝牙核心规范规定的范围。 时间帧间间隔（T_IFS）是同一信道索引上两个连续分组之间的时间间隔，并且由BLE规范设置为150us。
 
