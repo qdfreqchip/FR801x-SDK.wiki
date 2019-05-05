@@ -39,4 +39,4 @@
 | Scan Duration | The duration in which the device stays in the scanning state |10ms to infinity |
 
 请注意，扫描通道的顺序是不可配置的，设备将分别在通道37（2402 MHz），通道38（2426 MHz）和通道39（2480 MHz）上扫描，并按照每个扫描间隔的顺序进行扫描 由扫描窗口定义的时间。 下图直观地显示了扫描参数：
-<div align=center><img src="https://github.com/FreqBLE/Images/blob/master/SDK/BLE%20Advertising%20and%20Scanning/scanning_diagram.png?raw=true" width = 60% height = 60%></div> 
+<div align=center><img src="https://raw.githubusercontent.com/wiki/qdfreqchip/FR801x-SDK/Images/BLE%20Advertising%20and%20Scanning/scanning_diagram.png?raw=true" width = 60% height = 60%></div> 
