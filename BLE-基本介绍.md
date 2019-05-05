@@ -3,7 +3,7 @@
 
 # BLE协议栈基础知识
 
-<div align=center><img src="https://github.com/FreqBLE/Images/blob/master/SDK/BLE%20Fundamentals/ble%20protocol%20basic.jpeg?raw=true" width = 60% height = 60%>
+<div align=center><img src="https://raw.githubusercontent.com/wiki/qdfreqchip/FR801x-SDK/Images/BLE%20Fundamentals/ble%20protocol%20basic.jpeg?raw=true" width = 60% height = 60%>
   
 图1. BLE协议栈。</div>  
 图1.显示了BLE协议栈架构。
