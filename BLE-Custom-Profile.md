@@ -15,6 +15,26 @@ GATT data is exposed using attributes that are organized to describe the informa
 
 * **Characteristics** hold individual measurements, control points or other data, they are the main elements in GATT database to handle data. 
 
-* **Descriptors** define how characteristics must be accessed.
+* **Descriptors** define how characteristics must be accessed, mostly notification mode, or indication mode.
 
 <div align=center><img src="https://raw.githubusercontent.com/wiki/qdfreqchip/FR801x-SDK/Images/BLE%20Custom%20Profile/gatt_database_structure.png?raw=true" width = 80% height = 80%></div>
+
+## Defining a Custom BLE Profile
+A custom BLE profile incorporates custom services and characteristics. It can also include standard services and
+characteristics. 
+### Defining Services
+The first thing to analyze while creating a custom BLE application is the set of functions that the application requires.
+Each of these functions is represented by a custom service, which can then be used to obtain any data required. 
+
+### Defining Characteristics
+Next, you need to define characteristics for each service. This definition contains the following:
+* Data Value: The data value describes the type and the length of the data transferred. Supported data types
+include unsigned byte, signed byte, word, character string, and array.
+* Property: The property describes how the data value is accessed. Available choices are Broadcast, Read, Write,
+WriteWithoutResponse, Notify, Indicate, SignedWrite, and WritableAuxiliaries.
+* Permissions: Permissions describe the access permissions for the data. Permission settings are provided for
+Encryption, Authentication, and Authorization.
+* UUID: The UUID value (128-bit) uniquely identifies the characteristic.
+### Defining Descriptors
+Depending on the characteristics, you may add descriptors. These descriptors provide information to the user about
+characteristics. They can also be used by the GATT client device to enable or disable notifications and indications.
