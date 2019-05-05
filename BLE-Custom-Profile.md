@@ -20,7 +20,7 @@ GATT data is exposed using attributes that are organized to describe the informa
 <div align=center><img src="https://raw.githubusercontent.com/wiki/qdfreqchip/FR801x-SDK/Images/BLE%20Custom%20Profile/gatt_database_structure.png?raw=true" width = 80% height = 80%></div>
 
 ## Defining a Custom BLE Profile
-A custom BLE profile incorporates custom services and characteristics. It can also include standard services and
+A custom BLE profile incorporates custom services and characteristics. It can also include standard SIG defined services and
 characteristics. 
 ### Defining Services
 The first thing to analyze while creating a custom BLE application is the set of functions that the application requires.
