@@ -1,5 +1,5 @@
 # Generic Attribute Profile (GATT)
-Before implementing a custom profile, we need to be familiarized with the way BLE exchanges information. The Generic Attribute Profile (GATT) establishes how to exchange all profile and user data over a BLE connection. All standard BLE profiles are based on GATT and must comply with it to operate correctly.
+Before implementing a custom profile, we need to be familiarized with the way BLE exchanges information. The Generic Attribute Profile (GATT) defines how to exchange all profile information and user data over a BLE connection. All standard BLE profiles are based on GATT and must comply with it to operate correctly.
 
 GATT defines two communication roles: Server and Client.
 
