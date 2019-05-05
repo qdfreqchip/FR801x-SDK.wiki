@@ -8,4 +8,4 @@ Welcome to the Freqchip BLE wiki! [**中文**](https://github.com/qdfreqchip/FR8
 * [BLE Connections](https://github.com/qdfreqchip/FR801x-SDK/wiki/BLE-Connections)
 * [BLE Custom Profile](https://github.com/qdfreqchip/FR801x-SDK/wiki/BLE-Custom-Profile)
 * BLE Over The Air update (OTA) on FR801X
-* BLE Security Fundamentals
+* [BLE Security Fundamentals](https://github.com/qdfreqchip/FR801x-SDK/wiki/BLE-Security-Fundamentals)
