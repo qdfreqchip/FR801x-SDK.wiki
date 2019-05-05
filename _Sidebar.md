@@ -6,7 +6,7 @@
 * [BLE Connections](https://github.com/qdfreqchip/FR801x-SDK/wiki/BLE-Connections)
 * [BLE Custom Profile](https://github.com/qdfreqchip/FR801x-SDK/wiki/BLE-Custom-Profile)
 * BLE Over The Air update (OTA) on FR801X
-* BLE Security Fundamentals
+* [BLE Security Fundamentals](https://github.com/qdfreqchip/FR801x-SDK/wiki/BLE-Security-Fundamentals)
 
 -----------------------------------------------
 [中文首页](https://github.com/qdfreqchip/FR801x-SDK/wiki/%E4%B8%AD%E6%96%87%E9%A6%96%E9%A1%B5)
