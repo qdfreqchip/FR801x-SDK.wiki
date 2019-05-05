@@ -42,8 +42,8 @@ In Bluetooth low energy standard version 4.2 security is enhanced by the new LE 
 
 The tables below summarize the association models that can be used between both parties depending on their supported I/O capabilities (BLUETOOTH SPECIFICATION Version 4.2 [Vol 1, Part A] 5.4.1 Association Models).
 The term pairing means the generation and exchange of security keys, and the term bonding refers to the storage of the security keys so they can be used later.
-<div align=center><img src="https://raw.githubusercontent.com/wiki/qdfreqchip/FR801x-SDK/Images/BLE%20Security%20Fundamentals/pairing method.PNG?raw=true" width = 60% height = 60%></div>
-<div align=center><img src="https://raw.githubusercontent.com/wiki/qdfreqchip/FR801x-SDK/Images/BLE%20Security%20Fundamentals/pairing method 2.PNG?raw=true" width = 60% height = 60%></div>
+<div align=center><img src="https://raw.githubusercontent.com/wiki/qdfreqchip/FR801x-SDK/Images/BLE%20Security%20Fundamentals/pairing method.PNG?raw=true" width = 80% height = 80%></div>
+<div align=center><img src="https://raw.githubusercontent.com/wiki/qdfreqchip/FR801x-SDK/Images/BLE%20Security%20Fundamentals/pairing method 2.PNG?raw=true" width = 80% height = 80%></div>
 
 ### Encryption
 Bluetooth low energy technology uses AES-CCM cryptography for encryption and the encryption is performed by the Bluetooth low energy controller. This encryption function generates 128-bit encrypted using the AES-128-bit block cypher as defined in FIPS-1971.
