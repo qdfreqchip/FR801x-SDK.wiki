@@ -27,8 +27,10 @@ The Bluetooth low energy security features provide protection against the follow
 
 **Man-in-the-Middle Protection**  
 A Man-in-the-Middle (MITM) attack requires the ability to monitor, alter or inject messages into a communications. This can for example be done with active eavesdropping where the attacker listens and relays messages between two parties who think are directly communicating with each other’s over a private connection which is actually fully controlled by the attacker. Bluetooth low energy technology provides protection against MITM attacks if the devices are paired either by using the passkey entry or out-of-band pairing method. Alternatively LE Secure connections and the numeric comparison pairing method can be used in devices that use Bluetooth 4.2 or newer standards.  
+
 **Protection against Passive Eavesdropping**  
 Passive Eavesdropping means that someone is passively listening (for example by using a sniffer) to the communication of others. To protect against passive eavesdropping LE Secure Connection uses ECDH public key cryptography, which provides a very high degree of strength against passive eavesdropping attacks as it allows the key exchange over unsecured channels.  
+
 **Privacy Protection**  
 Since most Bluetooth low energy devices have an address associated to them and the address is carried in the advertisement packets, it is possible to associate the address to devices in order to track them. The privacy feature in Bluetooth low energy technology and the frequently changing address can be used to protect against tracking.
 
