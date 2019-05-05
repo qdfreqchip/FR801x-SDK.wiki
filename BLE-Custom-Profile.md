@@ -54,4 +54,4 @@ Note that when use smart phone apps like BLE Scanner to browse the service, it m
 | 5 | 0xFFF5 | 100 Byte | Authenticated Read/Write | simple_gatt_profile.c |
 
 Below diagram shows the profile in GATT database structure:
-<div align=center><img src="https://raw.githubusercontent.com/wiki/qdfreqchip/FR801x-SDK/Images/BLE%20Custom%20Profile/example gatt database structure.png?raw=true" width = 80% height = 80%></div>
+<div align=center><img src="https://raw.githubusercontent.com/wiki/qdfreqchip/FR801x-SDK/Images/BLE%20Custom%20Profile/example gatt database structure.png?raw=true" width = 100% height = 100%></div>
