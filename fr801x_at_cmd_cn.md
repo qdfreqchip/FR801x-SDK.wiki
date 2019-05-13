@@ -1,6 +1,6 @@
 # 开发板IO连线及固件下载  
 * UART0作为AT指令及透传通信的引脚，PC5为TX, PC4为RX； UART1作为LOG打印接口，PA3为TX, PA2为RX
-* 固件可以从examples\at_cmd\prebuilt下载
+* 固件可以从[SDK/examples/at_cmd/prebuilt](https://github.com/qdfreqchip/FR801x-SDK/tree/master/examples/at_cmd/prebuilt)下载
 
 # AT指令列表及解释
 * AT指令的主要列表如下图所示:
