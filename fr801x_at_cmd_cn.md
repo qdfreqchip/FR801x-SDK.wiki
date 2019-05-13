@@ -4,7 +4,7 @@
 
 # AT指令列表及解释
 * AT指令的主要列表如下图所示:
-   <div align=center><img src="https://raw.githubusercontent.com/wiki/qdfreqchip/FR801x-SDK/AT_CMD_list.png" width = 80% height = 80%></div>  
+   <div align=center><img src="https://raw.githubusercontent.com/wiki/qdfreqchip/FR801x-SDK/AT_CMD_list.png" width = 100% height = 100%></div>  
 * 如上图所示，如果指令后加问号，说明是Get指令，如果后面接等号，说明是Set指令。具体的指令列表及相应的解释如下：<br>
   **(设备名称)  AT+NAME** `AT+NAME=FR801x_BLE_NO1` <br><br>
   **(MAC地址)  AT+MAC**   `AT+MAC=112233AABBCC` <br><br>
