@@ -26,7 +26,7 @@
 * tools: 上位机工具， 例如烧录工具以及KEIL调试脚本的补丁等等
 
 # J-Link SWD 调试
-* 从SDK里面拷贝 tools\script\FR8010_xMb.FLM 到C:\Keil_v5\ARM\Flash
+* 从SDK里面拷贝 tools\script\FR801X.FLM 到C:\Keil_v5\ARM\Flash
 * 打开需要的例程, 然后选择Options->Debug
 * 设置J-Link类型为J-LINK/J-TRACE， 再点击按键 "Settings"
 * 跳到"Flash Download", 再点击按键"Add" 去选择Algorithm "FR8010 512kB Flash"或"FR8010 256kB Flash"

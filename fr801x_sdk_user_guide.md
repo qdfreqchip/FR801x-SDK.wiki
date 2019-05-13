@@ -8,13 +8,13 @@
 * Run the programming tool in the folder tools\flash_programming. fr801x_flash_4Mb.exe is for FR8016A and FR8018A. fr801x_flash_2Mb.exe is for FR8012 and FR8017.
 * This tool use UART to program the flash, Pin_PA2 is RX and Pin_PA3 is TX
 * The major screen of the flashing tools is as below:
-<div align=center><img src="https://raw.githubusercontent.com/wiki/qdfreqchip/FR801x-SDK/FlashProgrammingToolMain.PNG" width = 60% height = 60%></div>  
+<div align=center><img src="https://raw.githubusercontent.com/wiki/qdfreqchip/FR801x-SDK/FlashProgrammingToolMain_en.PNG" width = 60% height = 60%></div>  
 * Import DAT file which means the binary image file
 * Choose COM Port of EVM board and baud rate can be 115200 or 57600
 * Click the button “Open”, the current status is changed to be "Waiting for Connection"  
-<div align=center><img src="https://raw.githubusercontent.com/wiki/qdfreqchip/FR801x-SDK/FlashProgrammingToolWaitForConnect.PNG" width = 60% height = 60%></div>
-* Reset EVM board, the status is changed to be "Connected(flash)", as below:
-<div align=center><img src="https://raw.githubusercontent.com/wiki/qdfreqchip/FR801x-SDK/FlashProgrammingToolConnected.PNG" width = 60% height = 60%></div>
+<div align=center><img src="https://raw.githubusercontent.com/wiki/qdfreqchip/FR801x-SDK/FlashProgrammingToolWaitForConnect_en.PNG" width = 60% height = 60%></div>
+* Reset EVM board, it will start to flash the binary image automatically. While it's done, you'll see as below:
+<div align=center><img src="https://raw.githubusercontent.com/wiki/qdfreqchip/FR801x-SDK/FlashProgrammingToolSucceeded_en.PNG" width = 60% height = 60%></div>
 * Click the button "Write all the contents", while it's finished, the tool shows a succeeded message
 
 # Structure of Directories
@@ -26,7 +26,7 @@
 * tools: PC tools for FR801x: flash programming tool and patch for Keil debugging on FR801x
 
 # J-Link SWD Debugging
-* Patching FR801x script: Copy tools\script\FR8010_xMb.FLM to C:\Keil_v5\ARM\Flash
+* Patching FR801x script: Copy tools\script\FR801X.FLM to C:\Keil_v5\ARM\Flash
 * Open sample project, then choose Options->Debug
 * Set J-Link type as J-LINK/J-TRACE and click the button "Settings"
 * Siwtch to tab "Flash Download", then click the button "Add" to choose the Algorithm "FR8010 512kB Flash" or "FR8010 256kB Flash"
