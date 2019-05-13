@@ -5,7 +5,7 @@
 * Binary image ble_simple_peripheral.bin is generaged in the folder examples\ble_peripheral\ble_simple_peripheral\proj\Output
 
 # Flash Programming
-* Run the programming tool in the folder tools\flash_programming\fr801x_flash.exe.
+* Run the programming tool in the folder tools\flash_programming\fr801x_flash_en.exe.
 * This tool use UART to program the flash, Pin_PA2 is RX and Pin_PA3 is TX
 * The major screen of the flashing tools is as below:
 <div align=center><img src="https://raw.githubusercontent.com/wiki/qdfreqchip/FR801x-SDK/FlashProgrammingToolMain_en.PNG" width = 60% height = 60%></div>  

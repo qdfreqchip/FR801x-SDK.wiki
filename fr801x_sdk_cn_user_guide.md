@@ -5,7 +5,7 @@
 * 固件ble_simple_peripheral.bin会在目录examples\ble_peripheral\ble_simple_peripheral\proj\Output里面生成
 
 # 烧录程序
-* 运行烧录工具，具体的位置是在tools\flash_programming\fr801x_flash.exe.
+* 运行烧录工具，具体的位置是在tools\flash_programming\fr801x_flash_cn.exe.
 * 这个烧录工具使用UART来烧录FLASH, Pin_PA2是RX，Pin_PA3是TX
 * 烧录工具的主要界面如下图所示:
 <div align=center><img src="https://raw.githubusercontent.com/wiki/qdfreqchip/FR801x-SDK/FlashProgrammingToolMain.PNG" width = 60% height = 60%></div>  
