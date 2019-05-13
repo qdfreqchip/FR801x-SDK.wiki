@@ -7,7 +7,7 @@ A BLE connection always consists of two devices. The device that initiates the c
 ## Link Layer
 
 Link Layer is a part of a Bluetooth Low Energy application that keeps track of whether the device is in a connected state (link) or not. As described in [BLE Advertising and Scanning](https://github.com/qdfreqchip/FR801x-SDK/wiki/BLE-Advertising-and-Scanning), in order for BLE devices to find each other, they must either scan or advertise. A scanning device that has found a connectable advertiser can initiate a connection. The Link Layer states are summed up in the following figure.
-<div align=center><img src="https://github.com/FreqBLE/Images/blob/master/SDK/BLE%20Connections/gap_state_diagram.png?raw=true" width = 50% height = 50%></div>
+<div align=center><img src="https://raw.githubusercontent.com/wiki/qdfreqchip/FR801x-SDK/Images/BLE%20Connections/gap_state_diagram.png?raw=true" width = 50% height = 50%></div>
 
 As explained in [BLE Advertising and Scanning](https://github.com/qdfreqchip/FR801x-SDK/wiki/BLE-Advertising-and-Scanning), a Bluetooth Low Energy device has a role defined in GAP, which can be one or more of the following: _Broadcaster, Observer, Peripheral_ or _Central_. As only peripherals and centrals can enter connections. A peripheral is device with the ability to advertise, and enter a connection as the slave. A central is a device that can scan for BLE devices and initiate connections. The central will always be the master in the connection.
 
@@ -15,4 +15,4 @@ As explained in [BLE Advertising and Scanning](https://github.com/qdfreqchip/FR8
 The connection must be initiated by the central and then accepted by the peripheral device. The connection can be terminated from either the master or the slave.
 
 The two BLE devices are connected as long as they periodically exchange data. This exchange is called a _connection event_ and consists of both devices transmitting and receiving info consecutively. Each connection event starts with the master transmitting and the slave receiving. Then the slave transmits and the master receives. 
-<div align=center><img src="https://github.com/FreqBLE/Images/blob/master/SDK/BLE%20Connections/connection_event.png?raw=true" width = 100% height = 100%></div> 
+<div align=center><img src="https://raw.githubusercontent.com/wiki/qdfreqchip/FR801x-SDK/Images/BLE%20Connections/connection_event.png?raw=true" width = 100% height = 100%></div> 
